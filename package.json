@@ -29,7 +29,7 @@
     "bpmn-js": "^18.33.1",
     "bpmn-js-bpmnlint": "^0.25.0",
     "mri": "^1.1.4",
-    "rollup": "^4.67.4",
+    "rollup": "^4.69.3",
     "rollup-plugin-bpmnlint": "^0.4.1",
     "tiny-glob": "^0.2.6",
     "which": "^6.0.1"

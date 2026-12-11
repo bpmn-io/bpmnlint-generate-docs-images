@@ -38,7 +38,7 @@
     "bpmnlint": "^12.2.0",
     "degit": "^3.10.1",
     "npm-run-all2": "^9.0.4",
-    "puppeteer-core": "^25.16.0"
+    "puppeteer-core": "^26.0.0"
   },
   "peerDependencies": {
     "bpmnlint": ">= 10",

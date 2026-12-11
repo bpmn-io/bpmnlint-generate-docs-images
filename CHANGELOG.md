@@ -7,6 +7,7 @@ All notable changes to [bpmnlint-generate-docs-images](https://github.com/bpmn-i
 ___Note:__ Yet to be released changes appear here._
 
 * `DEPS`: update to `bpmn-js@18.33.1`
+* `DEPS`: update to `rollup@4.69.3`
 
 ## 1.4.0
 

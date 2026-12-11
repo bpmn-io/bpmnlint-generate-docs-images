@@ -6,6 +6,8 @@ All notable changes to [bpmnlint-generate-docs-images](https://github.com/bpmn-i
 
 ___Note:__ Yet to be released changes appear here._
 
+* `DEPS`: update to `bpmn-js@18.33.1`
+
 ## 1.4.0
 
 * `FEAT`: document command line options in `--help`  ([#5](https://github.com/bpmn-io/bpmnlint-generate-docs-images/pull/5))

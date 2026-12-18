@@ -11,6 +11,9 @@
     "test:example": "(cd tmp && npx degit github:bpmn-io/bpmnlint-plugin-example example --force && node ../cmd.js example --wd .)"
   },
   "bin": "cmd.js",
+  "engines": {
+    "node": ">= 24"
+  },
   "publishConfig": {
     "access": "public"
   },
@@ -31,7 +34,6 @@
     "mri": "^1.1.4",
     "rollup": "^4.69.3",
     "rollup-plugin-bpmnlint": "^0.4.1",
-    "tiny-glob": "^0.2.6",
     "which": "^7.0.0"
   },
   "devDependencies": {

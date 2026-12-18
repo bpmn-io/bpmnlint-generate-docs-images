@@ -9,6 +9,12 @@ ___Note:__ Yet to be released changes appear here._
 * `DEPS`: update to `bpmn-js@18.33.1`
 * `DEPS`: update to `rollup@4.69.3`
 * `DEPS`: update to `which@7.0.0`
+* `CHORE`: use Node built-in `fs.globSync`
+* `DEPS`: drop `tiny-glob`
+
+### Breaking Changes
+
+* Node 24 is required to use this tool. Make sure to update.
 
 ## 1.4.0
 

@@ -9,7 +9,6 @@ const puppeteer = require('puppeteer-core');
 const browserOptions = require('./src/browser-options');
 
 const mri = require('mri');
-const glob = require('tiny-glob');
 
 const {
   rollup
@@ -163,10 +162,7 @@ async function globRules(pluginDirectory) {
     return [];
   }
 
-  return await glob('*.md', {
-    cwd: ruleDirectory,
-    filesOnly: true
-  });
+  return glob('*.md', ruleDirectory);
 }
 
 async function globRules(pluginDirectory) {
@@ -177,10 +173,7 @@ async function globRules(pluginDirectory) {
     return [];
   }
 
-  const rules = await glob('*.md', {
-    cwd: ruleDirectory,
-    filesOnly: true
-  });
+  const rules = glob('*.md', ruleDirectory);
 
   return rules.filter(r => r !== 'README.md');
 }
@@ -193,10 +186,7 @@ async function globExamples(pluginDirectory) {
     return [];
   }
 
-  return await glob('*.bpmn', {
-    cwd: path.join(pluginDirectory, 'docs/rules/examples'),
-    filesOnly: true
-  });
+  return glob('*.bpmn', exampleDirectory);
 }
 
 async function run() {
@@ -389,3 +379,9 @@ async function run() {
 run().catch(err => {
   return fail(err);
 });
+
+function glob(pattern, cwd) {
+  return fs.globSync(pattern, { cwd }).filter(
+    file => fs.statSync(path.join(cwd, file)).isFile()
+  );
+}
